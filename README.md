@@ -1,10 +1,7 @@
+<img width="498" height="212" alt="honkai-star-rail-hsr" src="https://github.com/user-attachments/assets/92c9e0f9-1a08-480b-8aba-6aa25d44b480" />
+
 <div align="center">
 
-  $\texttt{\color{#FBB63F} ♡}$ 
+  $\texttt{\color{#FFD1DC} 𝖢𝗁𝗎♡𝖢𝗁𝗎♡𝖢𝗁𝗎}$ 
   
 </div>
-
-<img width="2048" height="2048" alt="Image" src="https://github.com/user-attachments/assets/2298d804-a6cf-4d4b-a1d1-e6b5e42c37e9" />
-<br>
-<br>
-<img width="2343" height="1378" alt="Image" src="https://github.com/user-attachments/assets/57d5997c-8e73-494e-8adf-80f630dd2920" />
